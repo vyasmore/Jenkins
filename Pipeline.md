@@ -169,6 +169,5 @@ post {
 <li><strong>Version control</strong> — Jenkinsfile can be stored in GitHub</li>
 <li><strong>Easy deployment</strong> — deploy to servers automatically</li>
 <li><strong>Logs</strong> — Jenkins keeps the output of every stage.</li>
-<li></li>
 </ul>
 
