@@ -79,7 +79,7 @@ post {
 }
 }
 </code></pre>
-<h2 id="why-pipeline">Why Pipeline</h2>
+<h2 id="why-pipeline--">Why Pipeline :-</h2>
 <p><strong>Pipeline:</strong> Jenkins manages the <strong>entire software delivery workflow as code</strong>.</p>
 <p>Jenkins Pipeline is important because it <strong>automates the entire software delivery process</strong>—from getting code from GitHub to testing, building, and deploying the application.</p>
 <pre><code>Developer → GitHub → Jenkins Pipeline → Build → Test → Docker → Deploy
