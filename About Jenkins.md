@@ -46,7 +46,7 @@
               │ Server    │
               └───────────┘
 </code></pre>
-<h3 id="a-basic-workflow">A basic workflow</h3>
+<h3 id="a-basic-workflow--">A basic workflow :-</h3>
 <pre><code>Developer
    ↓
 GitHub
